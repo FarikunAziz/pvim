@@ -17,7 +17,7 @@ function M.config()
 
   require("Comment").setup {
     pre_hook = function (ctx)
-      if vim.bo.filetype == "cmake" then
+      if vim.bo.filetype == "cmake" or vim.bo.filetype == "swayconfig" then
         return "# %s"
       end
 

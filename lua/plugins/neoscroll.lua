@@ -1,5 +1,5 @@
 local M = {
-  "nvim-neorocks/neoscroll.nvim", 
+  "karb94/neoscroll.nvim",
   event = {"BufReadPre","BufNewFile"},
 }
 
